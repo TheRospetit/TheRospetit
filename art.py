@@ -67,7 +67,7 @@ def text_pixels(text):
 def header(mode):
     """Pixel title that a scanner paints in spectral colours, then a typed tagline that rotates."""
     t = THEMES[mode]
-    w, h, px = 860, 150, 8
+    w, h, px = 860, 168, 8
     pixels, cols = text_pixels("HI, I'M JAN")
     x0, y0 = (w - cols * px) // 2, 34
     sweep, cycle = 2.4, 8.0  # seconds the scanner takes to cross / full loop
@@ -102,7 +102,7 @@ def header(mode):
         out.append(f'<rect x="{x0 + i * px}" y="{ry}" width="{px}" height="3" fill="{lerp_hex(SPECTRUM, i / cols)}"/>')
     out.append(f'<text x="{x0}" y="{ry + 18}" fill="{t["dim"]}" font-size="11px">400 nm</text>')
     out.append(f'<text x="{x0 + cols * px}" y="{ry + 18}" fill="{t["dim"]}" font-size="11px" text-anchor="end">610 nm</text>')
-    out += typed_taglines(t, w, ry + 52)
+    out += typed_taglines(t, w, ry + 42)  # baseline must stay inside h
     out.append("</svg>")
     return "\n".join(out)
 
