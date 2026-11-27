@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="header_light.svg">
-  <img alt="Hi, I'm Jan: pixel title painted by a spectral scanner" src="header_dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="banner_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="banner_light.svg">
+  <img alt="Hi, I'm Jan: pixel title painted by a spectral scanner" src="banner_dark.svg">
 </picture>
 
 <picture>

@@ -196,7 +196,7 @@ if __name__ == "__main__":
     stats = fetch_stats()
     print("stats:", {k: v for k, v in stats.items() if k != "weeks"})
     for mode in PALETTES:
-        files = {f"{mode}_mode.svg": render(mode, stats), f"header_{mode}.svg": art.header(mode),
+        files = {f"{mode}_mode.svg": render(mode, stats), f"banner_{mode}.svg": art.header(mode),
                  f"prism_{mode}.svg": art.prism(mode)}
         if "weeks" in stats:  # needs a token; without one the old contribution SVGs stay
             files[f"contrib_{mode}.svg"] = art.contributions(mode, stats["weeks"], stats["total"])
