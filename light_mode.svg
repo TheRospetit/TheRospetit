@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="460" viewBox="0 0 860 460" font-family="Consolas, Menlo, monospace" font-size="13px" shape-rendering="crispEdges">
 <rect x="0.5" y="0.5" width="859" height="459" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<style>.hl{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}</style>
 <path d="M120 46L129 46L135 40L126 40Z" fill="#4b2a2a"/>
 <path d="M129 46L138 46L144 40L135 40Z" fill="#492929"/>
 <path d="M138 46L147 46L153 40L144 40Z" fill="#442626"/>
@@ -1680,8 +1681,8 @@
 <rect x="255" y="379" width="9" height="9" fill="#323a40"/>
 <rect x="264" y="379" width="9" height="9" fill="#2c3236"/>
 <rect x="273" y="379" width="9" height="9" fill="#323a40"/>
-<path d="M90 76L342 76L348 70L96 70Z" fill="none" fill-opacity="0" stroke="#ffa663" stroke-width="1.5"/>
-<path d="M342 76L348 70L348 322L342 328Z" fill="none" fill-opacity="0" stroke="#ffa663" stroke-width="1.5"/>
+<path d="M90 76L342 76L348 70L96 70Z" fill="none" class="hl" fill-opacity="0" stroke="#ffa663" stroke-width="1.5"/>
+<path d="M342 76L348 70L348 322L342 328Z" fill="none" class="hl" fill-opacity="0" stroke="#ffa663" stroke-width="1.5"/>
 <text x="356" y="338" fill="#c97b4a" font-size="11px">λ ≈ 610 nm</text>
 <text x="445" y="55" xml:space="preserve"><tspan fill="#0969da">therospetit@github </tspan><tspan fill="#8c959f">───────────────────────────────</tspan></text>
 <text x="445" y="93" xml:space="preserve"><tspan fill="#953800">OS: </tspan><tspan fill="#8c959f">........................................ </tspan><tspan fill="#24292f">macOS</tspan></text>
@@ -1699,5 +1700,5 @@
 <text x="445" y="359" xml:space="preserve"><tspan fill="#953800">LinkedIn: </tspan><tspan fill="#8c959f">........................ </tspan><tspan fill="#24292f">in/janrubiorico</tspan></text>
 <text x="445" y="397" xml:space="preserve"><tspan fill="#0969da">─ GitHub Stats </tspan><tspan fill="#8c959f">───────────────────────────────────</tspan></text>
 <text x="445" y="416" xml:space="preserve"><tspan fill="#953800">Repos: </tspan><tspan fill="#8c959f">............... </tspan><tspan fill="#24292f">5</tspan><tspan fill="#8c959f"> | </tspan><tspan fill="#953800">Stars: </tspan><tspan fill="#8c959f">.............. </tspan><tspan fill="#24292f">1</tspan></text>
-<text x="445" y="435" xml:space="preserve"><tspan fill="#953800">Commits (1y): </tspan><tspan fill="#8c959f">...... </tspan><tspan fill="#24292f">967</tspan><tspan fill="#8c959f"> | </tspan><tspan fill="#953800">Followers: </tspan><tspan fill="#8c959f">.......... </tspan><tspan fill="#24292f">0</tspan></text>
+<text x="445" y="435" xml:space="preserve"><tspan fill="#953800">Commits (1y): </tspan><tspan fill="#8c959f">...... </tspan><tspan fill="#24292f">968</tspan><tspan fill="#8c959f"> | </tspan><tspan fill="#953800">Followers: </tspan><tspan fill="#8c959f">.......... </tspan><tspan fill="#24292f">0</tspan></text>
 </svg>

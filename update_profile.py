@@ -7,6 +7,8 @@ import json
 import os
 import urllib.request
 
+import art
+
 USER = "TheRospetit"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 W = 50  # info column width in characters
@@ -82,7 +84,7 @@ def cube(label_colour):
     top = [(x0, y0), (x0 + N * CELL, y0), (x0 + N * CELL + STEP, y0 - STEP), (x0 + STEP, y0 - STEP)]
     right = [(x0 + N * CELL, y0), (x0 + N * CELL + STEP, y0 - STEP),
              (x0 + N * CELL + STEP, y0 - STEP + N * CELL), (x0 + N * CELL, y0 + N * CELL)]
-    stroke = f' fill-opacity="0" stroke="{shade(ORANGE, 1.35)}" stroke-width="1.5"'
+    stroke = f' class="hl" fill-opacity="0" stroke="{shade(ORANGE, 1.35)}" stroke-width="1.5"'
     out.append(poly(top, "none", stroke))
     out.append(poly(right, "none", stroke))
     lx, ly = x0 + N * CELL + STEP + 8, y0 - STEP + N * CELL + 16
@@ -113,9 +115,14 @@ def fetch_stats():
     stats = {"repos": user["public_repos"], "followers": user["followers"],
              "stars": sum(r["stargazers_count"] for r in repos), "commits": "-"}
     if TOKEN:  # GraphQL needs a token; without one the commit count stays "-"
-        q = "query($u:String!){user(login:$u){contributionsCollection{totalCommitContributions restrictedContributionsCount}}}"
+        q = ("query($u:String!){user(login:$u){contributionsCollection{totalCommitContributions "
+             "restrictedContributionsCount contributionCalendar{totalContributions weeks{contributionDays"
+             "{date contributionCount contributionLevel}}}}}}")
         cc = gh("https://api.github.com/graphql", {"query": q, "variables": {"u": USER}})["data"]["user"]["contributionsCollection"]
         stats["commits"] = f'{cc["totalCommitContributions"] + cc["restrictedContributionsCount"]:,}'
+        cal = cc["contributionCalendar"]
+        stats["weeks"] = [w["contributionDays"] for w in cal["weeks"]]
+        stats["total"] = cal["totalContributions"]
     return stats
 
 
@@ -165,6 +172,7 @@ def render(mode, stats):
         '<svg xmlns="http://www.w3.org/2000/svg" width="860" height="460" viewBox="0 0 860 460" '
         'font-family="Consolas, Menlo, monospace" font-size="13px" shape-rendering="crispEdges">',
         f'<rect x="0.5" y="0.5" width="859" height="459" rx="10" fill="{p["bg"]}" stroke="{p["border"]}"/>',
+        "<style>.hl{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}</style>",
         *cube(shade(ORANGE, 1.1) if mode == "dark" else "#" + ORANGE),
     ]
     for i, segs in enumerate(info_lines(stats)):
@@ -185,9 +193,14 @@ def selfcheck():
 
 if __name__ == "__main__":
     selfcheck()
+    art.selfcheck()
     stats = fetch_stats()
-    print("stats:", stats)
+    print("stats:", {k: v for k, v in stats.items() if k != "weeks"})
     for mode in PALETTES:
-        with open(f"{mode}_mode.svg", "w", encoding="utf-8") as f:
-            f.write(render(mode, stats))
-    print("wrote dark_mode.svg, light_mode.svg")
+        files = {f"{mode}_mode.svg": render(mode, stats), f"header_{mode}.svg": art.header(mode)}
+        if "weeks" in stats:  # needs a token; without one the old contribution SVGs stay
+            files[f"contrib_{mode}.svg"] = art.contributions(mode, stats["weeks"], stats["total"])
+        for name, svg in files.items():
+            with open(name, "w", encoding="utf-8") as f:
+                f.write(svg)
+            print("wrote", name)
