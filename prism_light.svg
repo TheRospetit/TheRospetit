@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" font-family="Consolas, Menlo, monospace">
+<defs><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#24292f" stop-opacity=".10"/><stop offset="1" stop-color="#24292f" stop-opacity=".02"/></linearGradient><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter></defs>
+<style>
+.beam{stroke-dasharray:260;animation:draw 0.9s ease-out both}@keyframes draw{from{stroke-dashoffset:260}to{stroke-dashoffset:0}}
+.ray{stroke-dasharray:300;animation:draw2 0.7s ease-out both}@keyframes draw2{from{stroke-dashoffset:300}to{stroke-dashoffset:0}}
+.lab{opacity:0;animation:in .6s ease-out both}@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+.glass{animation:shine 4s ease-in-out 2.6s infinite}@keyframes shine{50%{opacity:.55}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.lab{opacity:1}.photon{display:none}}
+</style>
+<text x="24" y="32" fill="#0969da" font-size="13px">─ spectrum.of(jan)</text>
+<line class="beam" x1="24" y1="168" x2="247" y2="168" stroke="#24292f" stroke-width="6" opacity=".25" filter="url(#glow)"/>
+<line class="beam" x1="24" y1="168" x2="247" y2="168" stroke="#24292f" stroke-width="2"/>
+<line class="beam" x1="247" y1="168" x2="355" y2="162" stroke="#24292f" stroke-width="1.5" opacity=".5" style="animation-delay:.6s"/>
+<text x="24" y="156" fill="#8c959f" font-size="11px">jan</text>
+<path class="ray" style="animation-delay:1.00s" d="M355 162L520 62.0" stroke="#c97b4a" stroke-width="7" opacity=".25" filter="url(#glow)" fill="none"/>
+<path class="ray" style="animation-delay:1.00s" d="M355 162L520 62.0" stroke="#c97b4a" stroke-width="2.2" fill="none"/>
+<circle class="photon" r="2.4" fill="#24292f" opacity="0"><animateMotion path="M355 162L520 62.0" dur="2.20s" begin="1.80s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;.9;0" dur="2.20s" begin="1.80s" repeatCount="indefinite"/></circle>
+<g class="lab" style="animation-delay:1.45s"><rect x="524" y="58.0" width="8" height="8" fill="#c97b4a"/><text x="540" y="60.0" fill="#24292f" font-size="14px">Visual informatics</text><text x="540" y="76.0" fill="#8c959f" font-size="11px">my master&#x27;s at NTNU: imaging, hyperspectral data</text></g>
+<path class="ray" style="animation-delay:1.22s" d="M355 162L520 106.0" stroke="#c9a948" stroke-width="7" opacity=".25" filter="url(#glow)" fill="none"/>
+<path class="ray" style="animation-delay:1.22s" d="M355 162L520 106.0" stroke="#c9a948" stroke-width="2.2" fill="none"/>
+<circle class="photon" r="2.4" fill="#24292f" opacity="0"><animateMotion path="M355 162L520 106.0" dur="2.37s" begin="2.02s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;.9;0" dur="2.37s" begin="2.02s" repeatCount="indefinite"/></circle>
+<g class="lab" style="animation-delay:1.67s"><rect x="524" y="102.0" width="8" height="8" fill="#c9a948"/><text x="540" y="104.0" fill="#24292f" font-size="14px">Industrial robotics</text><text x="540" y="120.0" fill="#8c959f" font-size="11px">two years programming KUKA and ABB arms</text></g>
+<path class="ray" style="animation-delay:1.44s" d="M355 162L520 150.0" stroke="#6f8a45" stroke-width="7" opacity=".25" filter="url(#glow)" fill="none"/>
+<path class="ray" style="animation-delay:1.44s" d="M355 162L520 150.0" stroke="#6f8a45" stroke-width="2.2" fill="none"/>
+<circle class="photon" r="2.4" fill="#24292f" opacity="0"><animateMotion path="M355 162L520 150.0" dur="2.54s" begin="2.24s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;.9;0" dur="2.54s" begin="2.24s" repeatCount="indefinite"/></circle>
+<g class="lab" style="animation-delay:1.89s"><rect x="524" y="146.0" width="8" height="8" fill="#6f8a45"/><text x="540" y="148.0" fill="#24292f" font-size="14px">AI agents</text><text x="540" y="164.0" fill="#8c959f" font-size="11px">orchestrating coding agents, output verified</text></g>
+<path class="ray" style="animation-delay:1.66s" d="M355 162L520 194.0" stroke="#3f7a86" stroke-width="7" opacity=".25" filter="url(#glow)" fill="none"/>
+<path class="ray" style="animation-delay:1.66s" d="M355 162L520 194.0" stroke="#3f7a86" stroke-width="2.2" fill="none"/>
+<circle class="photon" r="2.4" fill="#24292f" opacity="0"><animateMotion path="M355 162L520 194.0" dur="2.71s" begin="2.46s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;.9;0" dur="2.71s" begin="2.46s" repeatCount="indefinite"/></circle>
+<g class="lab" style="animation-delay:2.11s"><rect x="524" y="190.0" width="8" height="8" fill="#3f7a86"/><text x="540" y="192.0" fill="#24292f" font-size="14px">Game dev</text><text x="540" y="208.0" fill="#8c959f" font-size="11px">simulation games with tiny autonomous people</text></g>
+<path class="ray" style="animation-delay:1.88s" d="M355 162L520 238.0" stroke="#4a5294" stroke-width="7" opacity=".25" filter="url(#glow)" fill="none"/>
+<path class="ray" style="animation-delay:1.88s" d="M355 162L520 238.0" stroke="#4a5294" stroke-width="2.2" fill="none"/>
+<circle class="photon" r="2.4" fill="#24292f" opacity="0"><animateMotion path="M355 162L520 238.0" dur="2.88s" begin="2.68s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;.9;0" dur="2.88s" begin="2.68s" repeatCount="indefinite"/></circle>
+<g class="lab" style="animation-delay:2.33s"><rect x="524" y="234.0" width="8" height="8" fill="#4a5294"/><text x="540" y="236.0" fill="#24292f" font-size="14px">Pixel &amp; voxel art from code</text><text x="540" y="252.0" fill="#8c959f" font-size="11px">palettes, low-res pipelines, this profile</text></g>
+<path class="ray" style="animation-delay:2.10s" d="M355 162L520 282.0" stroke="#5b4a8a" stroke-width="7" opacity=".25" filter="url(#glow)" fill="none"/>
+<path class="ray" style="animation-delay:2.10s" d="M355 162L520 282.0" stroke="#5b4a8a" stroke-width="2.2" fill="none"/>
+<circle class="photon" r="2.4" fill="#24292f" opacity="0"><animateMotion path="M355 162L520 282.0" dur="3.05s" begin="2.90s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;.9;0" dur="3.05s" begin="2.90s" repeatCount="indefinite"/></circle>
+<g class="lab" style="animation-delay:2.55s"><rect x="524" y="278.0" width="8" height="8" fill="#5b4a8a"/><text x="540" y="280.0" fill="#24292f" font-size="14px">Tool hacks</text><text x="540" y="296.0" fill="#8c959f" font-size="11px">like wrapping a Chrome extension for Safari</text></g>
+<path class="glass" d="M300 70L390 250L210 250Z" fill="url(#glass)" stroke="#24292f" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="300.0" y="276" fill="#8c959f" font-size="11px" text-anchor="middle">↻ this profile repaints itself every morning</text>
+</svg>

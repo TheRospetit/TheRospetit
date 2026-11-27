@@ -1,5 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="460" viewBox="0 0 860 460" font-family="Consolas, Menlo, monospace" font-size="13px" shape-rendering="crispEdges">
-<rect x="0.5" y="0.5" width="859" height="459" rx="10" fill="#0d1117" stroke="#30363d"/>
 <style>.hl{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}</style>
 <path d="M120 46L129 46L135 40L126 40Z" fill="#4b2a2a"/>
 <path d="M129 46L138 46L144 40L135 40Z" fill="#492929"/>
@@ -1699,6 +1698,6 @@
 <text x="445" y="340" xml:space="preserve"><tspan fill="#58a6ff">─ Contact </tspan><tspan fill="#484f58">────────────────────────────────────────</tspan></text>
 <text x="445" y="359" xml:space="preserve"><tspan fill="#ffa657">LinkedIn: </tspan><tspan fill="#484f58">........................ </tspan><tspan fill="#c9d1d9">in/janrubiorico</tspan></text>
 <text x="445" y="397" xml:space="preserve"><tspan fill="#58a6ff">─ GitHub Stats </tspan><tspan fill="#484f58">───────────────────────────────────</tspan></text>
-<text x="445" y="416" xml:space="preserve"><tspan fill="#ffa657">Repos: </tspan><tspan fill="#484f58">............... </tspan><tspan fill="#c9d1d9">5</tspan><tspan fill="#484f58"> | </tspan><tspan fill="#ffa657">Stars: </tspan><tspan fill="#484f58">.............. </tspan><tspan fill="#c9d1d9">1</tspan></text>
+<text x="445" y="416" xml:space="preserve"><tspan fill="#ffa657">Repos: </tspan><tspan fill="#484f58">............... </tspan><tspan fill="#c9d1d9">5</tspan><tspan fill="#484f58"> | </tspan><tspan fill="#ffa657">Stars: </tspan><tspan fill="#484f58">.............. </tspan><tspan fill="#c9d1d9">0</tspan></text>
 <text x="445" y="435" xml:space="preserve"><tspan fill="#ffa657">Commits (1y): </tspan><tspan fill="#484f58">...... </tspan><tspan fill="#c9d1d9">969</tspan><tspan fill="#484f58"> | </tspan><tspan fill="#ffa657">Followers: </tspan><tspan fill="#484f58">.......... </tspan><tspan fill="#c9d1d9">0</tspan></text>
 </svg>

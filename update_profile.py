@@ -171,7 +171,6 @@ def render(mode, stats):
     out = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="860" height="460" viewBox="0 0 860 460" '
         'font-family="Consolas, Menlo, monospace" font-size="13px" shape-rendering="crispEdges">',
-        f'<rect x="0.5" y="0.5" width="859" height="459" rx="10" fill="{p["bg"]}" stroke="{p["border"]}"/>',
         "<style>.hl{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}</style>",
         *cube(shade(ORANGE, 1.1) if mode == "dark" else "#" + ORANGE),
     ]
@@ -197,7 +196,8 @@ if __name__ == "__main__":
     stats = fetch_stats()
     print("stats:", {k: v for k, v in stats.items() if k != "weeks"})
     for mode in PALETTES:
-        files = {f"{mode}_mode.svg": render(mode, stats), f"header_{mode}.svg": art.header(mode)}
+        files = {f"{mode}_mode.svg": render(mode, stats), f"header_{mode}.svg": art.header(mode),
+                 f"prism_{mode}.svg": art.prism(mode)}
         if "weeks" in stats:  # needs a token; without one the old contribution SVGs stay
             files[f"contrib_{mode}.svg"] = art.contributions(mode, stats["weeks"], stats["total"])
         for name, svg in files.items():
