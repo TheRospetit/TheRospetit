@@ -197,9 +197,9 @@ if __name__ == "__main__":
     print("stats:", {k: v for k, v in stats.items() if k != "weeks"})
     for mode in PALETTES:
         files = {f"{mode}_mode.svg": render(mode, stats), f"hello_{mode}.svg": art.header(mode),
-                 f"spectrum_{mode}.svg": art.prism(mode)}
+                 f"rays_{mode}.svg": art.prism(mode)}
         if "weeks" in stats:  # needs a token; without one the old contribution SVGs stay
-            files[f"contrib_{mode}.svg"] = art.contributions(mode, stats["weeks"], stats["total"])
+            files[f"scan_{mode}.svg"] = art.contributions(mode, stats["weeks"], stats["total"])
         for name, svg in files.items():
             with open(name, "w", encoding="utf-8") as f:
                 f.write(svg)

@@ -11,9 +11,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="spectrum_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="spectrum_light.svg">
-  <img alt="A prism splits a beam into my interests: visual informatics, industrial robotics, AI agents, game dev, pixel and voxel art from code, tool hacks" src="spectrum_dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="rays_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="rays_light.svg">
+  <img alt="A prism splits a beam into my interests: visual informatics, industrial robotics, AI agents, game dev, pixel and voxel art from code, tool hacks" src="rays_dark.svg">
 </picture>
 
 <p align="center">
@@ -21,9 +21,9 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="contrib_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="contrib_light.svg">
-  <img alt="Last year of contributions as a pixel image read by a scanner, with the weekly signature below" src="contrib_dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="scan_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="scan_light.svg">
+  <img alt="Last year of contributions as a pixel image read by a scanner, with the weekly signature below" src="scan_dark.svg">
 </picture>
 
 <p align="right"><a href="https://www.linkedin.com/in/janrubiorico/"><img src="https://img.shields.io/badge/LinkedIn-janrubiorico-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a></p>

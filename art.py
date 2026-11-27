@@ -179,7 +179,6 @@ def contributions(mode, weeks, total):
         f"@keyframes pk{{0%,{SCAN / cycle * 100:.1f}%{{opacity:0}}{SCAN / cycle * 100 + 3:.1f}%,85%{{opacity:1}}95%,100%{{opacity:0}}}}",
         "@media (prefers-reduced-motion:reduce){*{animation:none!important}.p,.pk{opacity:1}.bar{opacity:0}}",
         "</style>",
-        f'<text x="{ox}" y="32" fill="{t["accent"]}" font-size="13px">─ contributions.scan</text>'
         f'<text x="{w - ox}" y="32" fill="{t["dim"]}" text-anchor="end">{total:,} in the last year · '
         "busier days sit at longer wavelengths</text>",
     ]
@@ -251,7 +250,6 @@ def prism(mode):
         ".glass{animation:shine 4s ease-in-out 2.6s infinite}@keyframes shine{50%{opacity:.55}}",
         "@media (prefers-reduced-motion:reduce){*{animation:none!important}.lab{opacity:1}.photon{display:none}}",
         "</style>",
-        f'<text x="24" y="32" fill="{t["accent"]}" font-size="13px">─ spectrum.of(ros)</text>',
         # incoming white beam with its glow
         f'<line class="beam" x1="24" y1="{beam_y}" x2="{entry[0]}" y2="{entry[1]}" stroke="{t["text"]}" '
         'stroke-width="6" opacity=".25" filter="url(#glow)"/>',
