@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="banner_light.svg">
-  <img alt="Hi, I'm Jan: pixel title painted by a spectral scanner" src="banner_dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="hello_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="hello_light.svg">
+  <img alt="Hi, I'm Ros: pixel title painted by a spectral scanner" src="hello_dark.svg">
 </picture>
 
 <picture>
@@ -11,9 +11,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="prism_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="prism_light.svg">
-  <img alt="A prism splits a beam into my interests: visual informatics, industrial robotics, AI agents, game dev, pixel and voxel art from code, tool hacks" src="prism_dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="spectrum_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="spectrum_light.svg">
+  <img alt="A prism splits a beam into my interests: visual informatics, industrial robotics, AI agents, game dev, pixel and voxel art from code, tool hacks" src="spectrum_dark.svg">
 </picture>
 
 <p align="center">

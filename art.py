@@ -21,9 +21,9 @@ GLYPHS = {  # 5x7 pixel font, only what the header needs
     "H": ["#...#", "#...#", "#...#", "#####", "#...#", "#...#", "#...#"],
     "I": ["#####", "..#..", "..#..", "..#..", "..#..", "..#..", "#####"],
     "M": ["#...#", "##.##", "#.#.#", "#.#.#", "#...#", "#...#", "#...#"],
-    "A": [".###.", "#...#", "#...#", "#####", "#...#", "#...#", "#...#"],
-    "N": ["#...#", "##..#", "#.#.#", "#..##", "#...#", "#...#", "#...#"],
-    "J": ["..###", "...#.", "...#.", "...#.", "#..#.", "#..#.", ".##.."],
+    "R": ["####.", "#...#", "#...#", "####.", "#.#..", "#..#.", "#...#"],
+    "O": [".###.", "#...#", "#...#", "#...#", "#...#", "#...#", ".###."],
+    "S": [".####", "#....", "#....", ".###.", "....#", "....#", "####."],
     ",": ["...", "...", "...", "...", "...", ".#.", "#.."],
     "'": [".#.", ".#.", "#..", "...", "...", "...", "..."],
     " ": ["...", "...", "...", "...", "...", "...", "..."],
@@ -68,7 +68,7 @@ def header(mode):
     """Pixel title that a scanner paints in spectral colours, then a typed tagline that rotates."""
     t = THEMES[mode]
     w, h, px = 860, 168, 8
-    pixels, cols = text_pixels("HI, I'M JAN")
+    pixels, cols = text_pixels("HI, I'M ROS")
     x0, y0 = (w - cols * px) // 2, 34
     sweep, cycle = 2.4, 8.0  # seconds the scanner takes to cross / full loop
     out = [
@@ -251,14 +251,14 @@ def prism(mode):
         ".glass{animation:shine 4s ease-in-out 2.6s infinite}@keyframes shine{50%{opacity:.55}}",
         "@media (prefers-reduced-motion:reduce){*{animation:none!important}.lab{opacity:1}.photon{display:none}}",
         "</style>",
-        f'<text x="24" y="32" fill="{t["accent"]}" font-size="13px">─ spectrum.of(jan)</text>',
+        f'<text x="24" y="32" fill="{t["accent"]}" font-size="13px">─ spectrum.of(ros)</text>',
         # incoming white beam with its glow
         f'<line class="beam" x1="24" y1="{beam_y}" x2="{entry[0]}" y2="{entry[1]}" stroke="{t["text"]}" '
         'stroke-width="6" opacity=".25" filter="url(#glow)"/>',
         f'<line class="beam" x1="24" y1="{beam_y}" x2="{entry[0]}" y2="{entry[1]}" stroke="{t["text"]}" stroke-width="2"/>',
         f'<line class="beam" x1="{entry[0]}" y1="{entry[1]}" x2="{exitp[0]}" y2="{exitp[1]}" stroke="{t["text"]}" '
         'stroke-width="1.5" opacity=".5" style="animation-delay:.6s"/>',
-        f'<text x="24" y="{beam_y - 12}" fill="{t["dim"]}" font-size="11px">jan</text>',
+        f'<text x="24" y="{beam_y - 12}" fill="{t["dim"]}" font-size="11px">ros</text>',
     ]
     n = len(RAYS)
     for i, (col, title, sub) in enumerate(RAYS):
@@ -289,7 +289,7 @@ def prism(mode):
 
 def selfcheck():
     assert lerp_hex(["000000", "ffffff"], 0.5) == "#808080"
-    pixels, cols = text_pixels("HI, I'M JAN")
+    pixels, cols = text_pixels("HI, I'M ROS")
     assert cols * 8 < 800 and len(pixels) > 50
     import re
     svg = header("dark")

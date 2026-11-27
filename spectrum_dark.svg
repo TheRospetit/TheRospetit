@@ -7,11 +7,11 @@
 .glass{animation:shine 4s ease-in-out 2.6s infinite}@keyframes shine{50%{opacity:.55}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.lab{opacity:1}.photon{display:none}}
 </style>
-<text x="24" y="32" fill="#58a6ff" font-size="13px">─ spectrum.of(jan)</text>
+<text x="24" y="32" fill="#58a6ff" font-size="13px">─ spectrum.of(ros)</text>
 <line class="beam" x1="24" y1="168" x2="247" y2="168" stroke="#c9d1d9" stroke-width="6" opacity=".25" filter="url(#glow)"/>
 <line class="beam" x1="24" y1="168" x2="247" y2="168" stroke="#c9d1d9" stroke-width="2"/>
 <line class="beam" x1="247" y1="168" x2="355" y2="162" stroke="#c9d1d9" stroke-width="1.5" opacity=".5" style="animation-delay:.6s"/>
-<text x="24" y="156" fill="#484f58" font-size="11px">jan</text>
+<text x="24" y="156" fill="#484f58" font-size="11px">ros</text>
 <path class="ray" style="animation-delay:1.00s" d="M355 162L520 62.0" stroke="#c97b4a" stroke-width="7" opacity=".25" filter="url(#glow)" fill="none"/>
 <path class="ray" style="animation-delay:1.00s" d="M355 162L520 62.0" stroke="#c97b4a" stroke-width="2.2" fill="none"/>
 <circle class="photon" r="2.4" fill="#c9d1d9" opacity="0"><animateMotion path="M355 162L520 62.0" dur="2.20s" begin="1.80s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;.9;0" dur="2.20s" begin="1.80s" repeatCount="indefinite"/></circle>
