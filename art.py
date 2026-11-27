@@ -291,6 +291,10 @@ def selfcheck():
     assert lerp_hex(["000000", "ffffff"], 0.5) == "#808080"
     pixels, cols = text_pixels("HI, I'M JAN")
     assert cols * 8 < 800 and len(pixels) > 50
+    import re
+    svg = header("dark")
+    h = int(re.search(r'height="(\d+)"', svg).group(1))
+    assert max(float(y) for y in re.findall(r'y="([\d.]+)" font-size="14px"', svg)) + 6 <= h, "tagline clipped"
     fake = [[{"contributionLevel": "NONE", "contributionCount": 0, "date": "2026-01-01"}] * 7] * 53
     fake[0] = [dict(fake[0][0], contributionLevel="FOURTH_QUARTILE", contributionCount=9)] + fake[0][1:]
     assert "<svg" in contributions("dark", fake, 9) and "<svg" in header("light") and "<svg" in prism("dark")
